@@ -102,5 +102,5 @@
     "reports/mining-pool-concentration-sensitivity-20261217T155726Z.md"
   ],
   "schema_version": "eagle-eye-dashboard-deployment-provenance/1.0.0",
-  "source_commit": "b0e930c2ddf280da25319d2c7628c7cbe7dda26c"
+  "source_commit": "9ebbd60a56122ad0065b421a9500e08830c2483b"
 }
