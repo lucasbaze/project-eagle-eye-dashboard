@@ -1,0 +1,106 @@
+{
+  "dashboard": {
+    "path": "index.html",
+    "sha256": "93689ec040b9e757411e72e37f1da6e138bb4ac589b98bfd1f3137f84bb07c86",
+    "size_bytes": 47890
+  },
+  "evidence": [
+    {
+      "path": "data/bitcoin-transition/accepted-artifacts.json",
+      "sha256": "b41bd5d79e0f2ced0df9544400b29368e3bf17875a7a2c1ea394280caec2f48b",
+      "size_bytes": 6280
+    },
+    {
+      "path": "data/bitcoin-transition/latest-run.json",
+      "sha256": "e4892fc40868eca2a4b2fb96bfb0a04e9b66a8fe172dfd3d8a9207629de766e5",
+      "size_bytes": 9802
+    },
+    {
+      "path": "data/bitcoin-transition/metric-manifest.json",
+      "sha256": "047492f2372bc7a46ce750cb6d1711b619b867efabd242d2e3194cde038f2feb",
+      "size_bytes": 19071
+    },
+    {
+      "path": "data/bitcoin-transition/observations.csv",
+      "sha256": "829f02c2e95d66ca252a12bc85ea62d379e1f92b58033e0947d6fa07e59dba9a",
+      "size_bytes": 16962
+    },
+    {
+      "path": "data/capital-migration/asset-movement-annual.csv",
+      "sha256": "5f22580fb6f92be63b7617af56ab66f113a6746124d74013557232439c9afb3d",
+      "size_bytes": 66494
+    },
+    {
+      "path": "data/capital-migration/global-wealth-annual.csv",
+      "sha256": "806c0a1e92b5f687aa348b066f981e5bd634eb3e9d4877e8ddde3f9353f3eaa8",
+      "size_bytes": 17098
+    },
+    {
+      "path": "data/economic-utility/btcmap/2026-12-17.json",
+      "sha256": "e1ff7bd740fa0db4af53283cfab2546c702cd35b0d5fab85d61d5993b661aea2",
+      "size_bytes": 27462647
+    },
+    {
+      "path": "data/mining-pool-concentration/20261207T235809Z.json",
+      "sha256": "7f876843625a14fd9257f5c7eccb196d679776d7d933b97bc78eb57e42fba1fc",
+      "size_bytes": 5594467
+    },
+    {
+      "path": "data/mining-pool-concentration/20261217T155726Z-adjacent-window-sensitivity.json",
+      "sha256": "482de4f3e23ebabfa7ebcaad14af3e83b8eface425e7494d6d407fb419293f3f",
+      "size_bytes": 4033882
+    },
+    {
+      "path": "reports/bitcoin-transition-baseline.md",
+      "sha256": "9267380994bff277be4859dfd629b759e566b70f92c9668e2b4b65578cca0739",
+      "size_bytes": 6420
+    },
+    {
+      "path": "reports/capital-migration-baseline.md",
+      "sha256": "573aa67311a141370cd63536a9061892f381af97cfa140a1acdb31422c0ad347",
+      "size_bytes": 23159
+    },
+    {
+      "path": "reports/economic-utility-baseline.md",
+      "sha256": "b0663099cddc371bc10ac78efdda9f7f5cbb336d1f8c2c1f7b3ee813862d6512",
+      "size_bytes": 2682
+    },
+    {
+      "path": "reports/mining-pool-concentration-baseline.md",
+      "sha256": "efa80d11528cad2566fc272b5cd5db1002dfe5df9e5e2fa9e53c4cf58dfb2f2b",
+      "size_bytes": 4052
+    },
+    {
+      "path": "reports/mining-pool-concentration-sensitivity-20261217T155726Z.md",
+      "sha256": "c7e35337e57f060f032a252c429c888681d2ca6eff20ca82caeaf29ce75c71d4",
+      "size_bytes": 3547
+    }
+  ],
+  "evidence_bundle": {
+    "path": "evidence-bundle.json",
+    "sha256": "d46ca1bca51bac1efb82571f1c06e0869cc3873f131b34fc3f2e65e2b7ea3e48",
+    "size_bytes": 2749
+  },
+  "evidence_count": 14,
+  "generated_paths": [
+    "data/bitcoin-transition/accepted-artifacts.json",
+    "data/bitcoin-transition/latest-run.json",
+    "data/bitcoin-transition/metric-manifest.json",
+    "data/bitcoin-transition/observations.csv",
+    "data/capital-migration/asset-movement-annual.csv",
+    "data/capital-migration/global-wealth-annual.csv",
+    "data/economic-utility/btcmap/2026-12-17.json",
+    "data/mining-pool-concentration/20261207T235809Z.json",
+    "data/mining-pool-concentration/20261217T155726Z-adjacent-window-sensitivity.json",
+    "evidence-bundle.json",
+    "index.html",
+    "provenance-manifest.json",
+    "reports/bitcoin-transition-baseline.md",
+    "reports/capital-migration-baseline.md",
+    "reports/economic-utility-baseline.md",
+    "reports/mining-pool-concentration-baseline.md",
+    "reports/mining-pool-concentration-sensitivity-20261217T155726Z.md"
+  ],
+  "schema_version": "eagle-eye-dashboard-deployment-provenance/1.0.0",
+  "source_commit": "8cceef1038d816e24a51111e1cbbc7563743fdc4"
+}

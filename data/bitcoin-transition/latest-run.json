@@ -1,0 +1,246 @@
+{
+  "accepted_inputs": [
+    {
+      "observed_or_retrieved_at": "2026-12-17T16:11:55.737356Z",
+      "path": "data/bitcoin-transition/accepted-artifacts.json",
+      "role": "accepted_artifacts_index",
+      "sha256": "b41bd5d79e0f2ced0df9544400b29368e3bf17875a7a2c1ea394280caec2f48b",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-17T14:06:24Z",
+      "path": "data/economic-utility/btcmap/2026-12-17.json",
+      "role": "btcmap_artifact",
+      "sha256": "e1ff7bd740fa0db4af53283cfab2546c702cd35b0d5fab85d61d5993b661aea2",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-17T14:06:24Z",
+      "path": "data/economic-utility/btcmap/2026-12-17.json.manifest.json",
+      "role": "btcmap_manifest",
+      "sha256": "969bba2b92dcdeca25787e43901f9df1a4a5f5dc301ca62b9113d78ea856477b",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/bitcoin-adoption-annual.csv",
+      "role": "capital_migration_adoption_csv",
+      "sha256": "a171602c1d70417229c841d8b7b5c966f56dd758aba46bcbe38e6cfb15a04bbe",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/wealth-composition-annual.csv",
+      "role": "capital_migration_composition_csv",
+      "sha256": "2961a9ef6c8eb5cf27720ebb3ef7697470f94180b1e9338d9006f56d761d2990",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/bitcoin-vs-electricity-annual.csv",
+      "role": "capital_migration_electricity_csv",
+      "sha256": "e4198b1cbdaaab9306dedffda30d08d41186ebe44d9bae2001ccf872b2dcd331",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/bitcoin-vs-gold-annual.csv",
+      "role": "capital_migration_gold_csv",
+      "sha256": "2e14b2ed35aef0f86e6523f919c96197bc1794a0e46218e4f81948fda7f47c65",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/lost-inaccessible-bitcoin-estimates.csv",
+      "role": "capital_migration_lost_csv",
+      "sha256": "1046b3f8fac667599bfc8701948082849b1b6ec0dad6ddfea901b41fa4b308c4",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/metric-manifest.json",
+      "role": "capital_migration_manifest",
+      "sha256": "04b707c2da6cf78741da17584471042278dd9d0c77bcb550f233eb6539d4f1ce",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/asset-movement-annual.csv",
+      "role": "capital_migration_movement_csv",
+      "sha256": "5f22580fb6f92be63b7617af56ab66f113a6746124d74013557232439c9afb3d",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/ownership-distribution-snapshots.csv",
+      "role": "capital_migration_ownership_csv",
+      "sha256": "c3007fd934be82a219460b41bc7a35efb889216dfd16dfa48e37772cb75fe5e1",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-09",
+      "path": "data/capital-migration/global-wealth-annual.csv",
+      "role": "capital_migration_wealth_csv",
+      "sha256": "806c0a1e92b5f687aa348b066f981e5bd634eb3e9d4877e8ddde3f9353f3eaa8",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-07T23:58:09.355296Z",
+      "path": "data/mining-pool-concentration/20261207T235809Z.json",
+      "role": "mining_frozen_baseline",
+      "sha256": "7f876843625a14fd9257f5c7eccb196d679776d7d933b97bc78eb57e42fba1fc",
+      "status": "accepted"
+    },
+    {
+      "observed_or_retrieved_at": "2026-12-17T16:11:55.737356Z",
+      "path": "data/mining-pool-concentration/20261217T155726Z-adjacent-window-sensitivity.json",
+      "role": "mining_sensitivity",
+      "sha256": "482de4f3e23ebabfa7ebcaad14af3e83b8eface425e7494d6d407fb419293f3f",
+      "status": "accepted"
+    }
+  ],
+  "blockers": [
+    "Commercial Adoption is a documented gap: No accepted aggregate business-revenue dataset exists.",
+    "Economic Utility live network activity is unavailable: no accepted live network-activity artifact was supplied; the prior Blockchain.com retrieval returned HTTP 503.",
+    "Financial Maturity is a documented gap: No accepted complete, non-duplicative global exposure dataset exists.",
+    "Institutional Resilience is a documented gap: No accepted versioned legal taxonomy and jurisdiction review is compiled.",
+    "Labor Adoption is a documented gap: No accepted global payroll census distinguishes direct BTC compensation from conversion services.",
+    "Monetary Sovereignty is a documented gap: No accepted beneficial-owner and custody-mode census exists."
+  ],
+  "generated_at": "2026-12-17T16:11:55.737356Z",
+  "methodology_version": "bitcoin-transition/1.0.0",
+  "metric_freshness": [
+    {
+      "age_days": 351,
+      "freshness_days": 550,
+      "metric_id": "btc_change_adjusted_transfer_volume_btc_annual",
+      "status": "fresh"
+    },
+    {
+      "age_days": 351,
+      "freshness_days": 550,
+      "metric_id": "btc_share_of_measured_private_wealth_pct",
+      "status": "fresh"
+    },
+    {
+      "age_days": 0,
+      "freshness_days": 62,
+      "metric_id": "btcmap_active_direct_acceptance_locations",
+      "status": "fresh"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 0,
+      "metric_id": "commercial_adoption_bitcoin_revenue",
+      "status": "unavailable"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 0,
+      "metric_id": "financial_maturity_bitcoin_credit_insurance",
+      "status": "unavailable"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 0,
+      "metric_id": "institutional_resilience_monetary_freedom_jurisdictions",
+      "status": "unavailable"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 0,
+      "metric_id": "labor_adoption_employees_paid_bitcoin",
+      "status": "unavailable"
+    },
+    {
+      "age_days": 10,
+      "freshness_days": 99999,
+      "metric_id": "mining_pool_hhi_attributed",
+      "status": "fresh"
+    },
+    {
+      "age_days": 10,
+      "freshness_days": 99999,
+      "metric_id": "mining_pool_top4_attributed_share_pct",
+      "status": "fresh"
+    },
+    {
+      "age_days": 0,
+      "freshness_days": 99999,
+      "metric_id": "mining_pool_top4_sensitivity_range_pct",
+      "status": "fresh"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 0,
+      "metric_id": "monetary_sovereignty_independent_custody_share",
+      "status": "unavailable"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 62,
+      "metric_id": "network_change_adjusted_transfer_btc_monthly",
+      "status": "unavailable"
+    },
+    {
+      "age_days": null,
+      "freshness_days": 62,
+      "metric_id": "network_transaction_count_monthly",
+      "status": "unavailable"
+    }
+  ],
+  "observation_schema_version": "bitcoin-transition-observations/1.0.0",
+  "output_hashes": {
+    "metric_manifest_sha256": "047492f2372bc7a46ce750cb6d1711b619b867efabd242d2e3194cde038f2feb",
+    "observations_sha256": "829f02c2e95d66ca252a12bc85ea62d379e1f92b58033e0947d6fa07e59dba9a"
+  },
+  "research_cutoff": "2026-12-17",
+  "schema_version": "bitcoin-transition-compiled-run/1.0.0",
+  "sensitivity_inclusion": {
+    "path": "data/mining-pool-concentration/20261217T155726Z-adjacent-window-sensitivity.json",
+    "sha256": "482de4f3e23ebabfa7ebcaad14af3e83b8eface425e7494d6d407fb419293f3f",
+    "status": "included"
+  },
+  "validation_results": [
+    {
+      "check": "capital_migration_manifest",
+      "detail": "required metric declarations and methodology metadata validated",
+      "status": "passed"
+    },
+    {
+      "check": "capital_migration_sources",
+      "detail": "8 exact CSV schemas / 500 rows; global wealth: 16 years; exact market-cap identity, share/percent and Shapley formulas, source dating, and 2023 denominator break validated; gold: 16 annual rows; stock/value/ratio/log-decomposition formulas validated; electricity: 16 annual rows; M/G and all fixed-price scenarios validated; observed-value ratio stays null; wealth composition: 26 rows; 2000-22 identities validated; 2023-25 wealth and unavailable derivative constructs remain null; asset movement: complete 21\u00d75 key grid; stable formula/source/cutoff metadata, 30 explicit nulls, and three ratio families validated; adoption: 234 unique indicator-years; 40 indicators/11 core; period cutoffs and percentage bounds validated; ownership: 64 snapshots; River 2026 categories reconcile to 21m BTC; ISO observation dates respect cutoff; lost/inaccessible: 23 unique records; range ordering and ISO observation cutoffs validated",
+      "status": "passed"
+    },
+    {
+      "check": "capital_migration_wealth",
+      "detail": "16 unique annual rows; 2023 comparability break preserved",
+      "status": "passed"
+    },
+    {
+      "check": "capital_migration_movement",
+      "detail": "5 unique annual change-adjusted transfer rows",
+      "status": "passed"
+    },
+    {
+      "check": "btcmap",
+      "detail": "live manifest hash and 43789 records validated",
+      "status": "passed"
+    },
+    {
+      "check": "mining_baseline",
+      "detail": "pinned SHA, exact 2,016-block identity, provenance, and recomputed metrics validated",
+      "status": "passed"
+    },
+    {
+      "check": "network_activity",
+      "detail": "explicit unavailable observations emitted",
+      "status": "not_supplied"
+    },
+    {
+      "check": "mining_sensitivity",
+      "detail": "explicit live artifact and five exact windows validated",
+      "status": "passed"
+    }
+  ]
+}
